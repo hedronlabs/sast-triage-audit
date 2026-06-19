@@ -1,0 +1,18 @@
+sast-triage-audit
+Copyright 2026 Hedron Labs
+
+This product includes data derived from SastBench.
+
+  SastBench
+  Copyright Rival Security / Rival Labs
+  Licensed under the Apache License, Version 2.0
+  https://github.com/RivalSecurity/sastbench
+  Paper: Feiglin & Dar, "SastBench", arXiv:2601.02941 (January 2026)
+
+The case identifiers, source snippets, and shipped "true_positive" /
+"false_positive" labels referenced in data/hand_label_case_id_map.json
+originate from SastBench and remain under its copyright and license.
+
+The independent judge verdicts (Sonnet 4.5, Gemini 2.5 Pro, GPT-5.3-codex,
+human expert, and the Hedron Labs specialist) and the analysis code in this
+repository are original work by Hedron Labs, licensed under Apache 2.0.
